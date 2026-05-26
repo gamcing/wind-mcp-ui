@@ -48,6 +48,8 @@ def test_streamlit_demo_guides_api_key_and_uses_bloomberg_theme():
     assert "st.context.cookies.get(WIND_API_KEY_COOKIE)" in source
     assert "document.cookie" in source
     assert "max-age=2592000" in source
-    assert "window.parent.location.reload()" in source
+    assert source.count("window.parent.location.reload()") == 2
+    assert "max-age=0" in source
     assert "st.rerun()" not in source[source.index("def render_api_key_gate"):source.index("def render_bloomberg_dataframe")]
+    assert "st.rerun()" not in source[source.index("if st.button(\"清除 API Key\")"):source.index("server_type = st.selectbox")]
     assert "with st.sidebar" not in source
