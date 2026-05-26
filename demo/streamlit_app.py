@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 import streamlit as st
 import streamlit.components.v1 as components
+from streamlit.runtime.scriptrunner import get_script_run_ctx
 
 from wind_mcp_ui.auth import mask_key
 from wind_mcp_ui.client import WindMcpClient
@@ -22,10 +23,20 @@ from wind_mcp_ui.reference_docs import (
     load_reference_tool_descriptions,
 )
 
+RUN_COMMAND = "uv run streamlit run demo/streamlit_app.py"
 API_PORTAL_URL = "https://aifinmarket.wind.com.cn/#/user/overview"
 WIND_API_KEY_COOKIE = "WIND_API_KEY"
 
 APP_CSS = Path(__file__).with_name("streamlit_app.css")
+
+
+def require_streamlit_runtime() -> None:
+    if get_script_run_ctx() is None:
+        print(f"请使用 Streamlit 启动本页面：{RUN_COMMAND}")
+        raise SystemExit(1)
+
+
+require_streamlit_runtime()
 
 
 def load_app_css() -> str:

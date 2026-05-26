@@ -1,0 +1,100 @@
+{
+  "mcpServers": {
+    "wind-stock": {
+      "isActive": true,
+      "name": "wind-stock",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_stock_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-global-stock": {
+      "isActive": true,
+      "name": "wind-global-stock",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_global_stock_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-fund": {
+      "isActive": true,
+      "name": "wind-fund",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_fund_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-index": {
+      "isActive": true,
+      "name": "wind-index",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_index_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-bond": {
+      "isActive": true,
+      "name": "wind-bond",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_bond_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-financial-docs": {
+      "isActive": true,
+      "name": "wind-financial-docs",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_financial_docs/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-economic": {
+      "isActive": true,
+      "name": "wind-economic",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_economic_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    },
+    "wind-analytics": {
+      "isActive": true,
+      "name": "wind-analytics",
+      "type": "streamableHttp",
+      "baseUrl": "https://mcp.wind.com.cn/vserver_analytics_data/mcp/",
+      "headers": {
+        "Authorization": "Bearer 【此处填写Wind API KEY，地址为：https://aifinmarket.wind.com.cn/#/user/overview】",
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json"
+      },
+      "installSource": "unknown"
+    }
+  }
+}

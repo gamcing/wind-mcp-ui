@@ -26,6 +26,8 @@ def test_streamlit_demo_guides_api_key_and_uses_bloomberg_theme():
     styled_source = source + css
 
     assert "https://aifinmarket.wind.com.cn/#/user/overview" in source
+    assert "uv run streamlit run demo/streamlit_app.py" in source
+    assert "get_script_run_ctx" in source
     assert "streamlit_app.css" in source
     assert "bb-key-card" in styled_source
     assert "BWHaasGroteskWeb" in styled_source

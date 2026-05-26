@@ -1554,6 +1554,8 @@ source = { editable = "." }
 dependencies = [
     { name = "httpx" },
     { name = "python-dotenv" },
+    { name = "streamlit" },
+    { name = "xlwings" },
 ]
 
 [package.optional-dependencies]
@@ -1599,8 +1601,10 @@ requires-dist = [
     { name = "pytest-httpx", marker = "extra == 'all'", specifier = ">=0.30" },
     { name = "pytest-httpx", marker = "extra == 'dev'", specifier = ">=0.30" },
     { name = "python-dotenv", specifier = ">=1.0" },
+    { name = "streamlit", specifier = ">=1.57.0" },
     { name = "streamlit", marker = "extra == 'all'", specifier = ">=1.35" },
     { name = "streamlit", marker = "extra == 'streamlit'", specifier = ">=1.35" },
+    { name = "xlwings", specifier = ">=0.35.3" },
     { name = "xlwings", marker = "extra == 'all'", specifier = ">=0.31" },
     { name = "xlwings", marker = "extra == 'excel'", specifier = ">=0.31" },
 ]
