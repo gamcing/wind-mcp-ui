@@ -1,0 +1,24 @@
+@font-face { font-family: BWHaasGroteskWeb; font-display: swap; font-weight: 400; font-style: normal; src: url('https://assets.bwbx.io/s3/fontservice/fonts/BWHaasGrotesk-55Roman-Web-5cf5733cd9.woff2') format('woff2'); }
+@font-face { font-family: BWHaasGroteskWeb; font-display: swap; font-weight: 700; font-style: normal; src: url('https://assets.bwbx.io/s3/fontservice/fonts/BWHaasGrotesk-75Bold-Web-de8c77cce2.woff2') format('woff2'); }
+.stApp, .stApp * { font-family: BWHaasGroteskWeb, Helvetica, Arial, sans-serif !important; }
+.stApp { background: #f2f2f2; color: #000; }
+#MainMenu, footer, [data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"], .stDeployButton { display: none !important; }
+.block-container { padding-top: 0.75rem; max-width: 1180px; }
+h1, h2, h3 { color: #000 !important; font-weight: 700 !important; letter-spacing: -0.035em; }
+p, label, .stMarkdown { color: #000; }
+.bb-hero { min-height: 72vh; display: flex; align-items: center; justify-content: center; }
+.bb-key-card { max-width: 720px; margin: 8vh auto 0; padding: 2.5rem; border: 1px solid #000; background: #fff; box-shadow: 8px 8px 0 #000; }
+.bb-terminal { display: inline-block; background: #000; color: #fff; padding: 0.35rem 0.55rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.bb-muted { color: #3c3c3c; font-size: 1.05rem; line-height: 1.45; }
+.bb-link a { color: #000 !important; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.bb-table .dataframe { background-color: #f2f2f2 !important; color: #000 !important; border: 1px solid #000 !important; font-size: 0.92rem; }
+.bb-table .dataframe th { background-color: #fff !important; color: #000 !important; border-color: #000 !important; font-weight: 700 !important; text-transform: uppercase; }
+.bb-table .dataframe th * { color: #000 !important; font-weight: 700 !important; }
+.bb-table .dataframe td { background-color: #fff !important; color: #000 !important; border-color: #d7d7d7 !important; }
+.bb-table .dataframe tbody tr:nth-child(even) td { background-color: #f2f2f2 !important; }
+.stButton > button, .stFormSubmitButton > button { background: #000; color: #fff !important; border: 1px solid #000; border-radius: 0; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; }
+.stButton > button *, .stFormSubmitButton > button * { color: #fff !important; }
+.stButton > button:hover, .stFormSubmitButton > button:hover { background: #fff; color: #000 !important; border-color: #000; }
+.stButton > button:hover *, .stFormSubmitButton > button:hover * { color: #000 !important; }
+[data-baseweb="select"] > div, textarea, input { background-color: #fff !important; color: #000 !important; border: 1px solid #000 !important; border-radius: 0 !important; }
+[data-baseweb="tab-list"] button { color: #000 !important; font-weight: 700; }
