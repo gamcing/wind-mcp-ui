@@ -56,6 +56,7 @@ def clear_api_key_cookie() -> None:
         f"""
         <script>
         document.cookie = "{WIND_API_KEY_COOKIE}=; path=/; max-age=0; SameSite=Lax";
+        window.parent.location.reload();
         </script>
         """,
         height=0,
@@ -163,7 +164,7 @@ with top_right:
     if st.button("清除 API Key"):
         del st.session_state["wind_api_key"]
         clear_api_key_cookie()
-        st.rerun()
+        st.info("正在清除 API Key...")
 
 server_type = st.selectbox(
     "1. 选择 server_type",
